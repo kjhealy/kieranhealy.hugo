@@ -10,7 +10,7 @@ categories:
 - Misc
 ---
 
-Leaving a restaurant last night, I saw a [Cadillac Escalade EXT](http://www.cadillac.com/cadillacjsp/models/ext/) for the first time. It was taking up most of the parking lot. The EXT is Cadillac's pick-up truck. If you're surprised that Cadillac makes a pick-up, you're not alone. In [a review](%20http://www.caranddriver.com/xp/Caranddriver/roadtests/2002/march/200203_roadtest_caddy_escaladeext.xml) by Car and Driver magazine, John Phillips writes:
+Leaving a restaurant last night, I saw a [Cadillac Escalade EXT](http://www.cadillac.com/cadillacjsp/models/ext/) for the first time. It was taking up most of the parking lot. The EXT is Cadillac's pick-up truck. If you're surprised that Cadillac makes a pick-up, you're not alone. In [a review](http://www.caranddriver.com/xp/Caranddriver/roadtests/2002/march/200203_roadtest_caddy_escaladeext.xml) by Car and Driver magazine, John Phillips writes:
 
 > Cadillac's brand manager says, "Cadillac research showed that there was a real need for the EXT." A real need for a Cadillac pickup? Really? If so, then here are a few things that I really need: An air-conditioned front yard. Iguana-skin patio furniture. Stigmata. Mint-flavored Drano. Gold-plated roof gutters. A 190-hp MerCruiser SaladShooter. A dog with a collapsible tail. An office desk that converts into a Hovercraft. Chrome slacks. A lifetime subscription to *Extreme Fidgeting*. A third arm. A fourth wife. A smokeless Cuban Robusto. Reusable Kleenex.
 

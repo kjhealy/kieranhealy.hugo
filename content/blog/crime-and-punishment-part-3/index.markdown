@@ -10,7 +10,7 @@ categories:
 - Sociology
 ---
 
-My conversation with [Iain Murray](http://englandssword.blogspot.com/) about crime and incarceration continues. (See [1](http://fiachra.soc.arizona.edu/blog/archives/000092.html), [2](%20http://englandssword.blogspot.com/2002_09_15_englandssword_archive.html), [3](http://fiachra.soc.arizona.edu/blog/archives/000097.html) and [4](http://englandssword.blogspot.com/2002_09_15_englandssword_archive.html) for previous installments.)
+My conversation with [Iain Murray](http://englandssword.blogspot.com/) about crime and incarceration continues. (See [1](http://fiachra.soc.arizona.edu/blog/archives/000092.html), [2](http://englandssword.blogspot.com/2002_09_15_englandssword_archive.html), [3](http://fiachra.soc.arizona.edu/blog/archives/000097.html) and [4](http://englandssword.blogspot.com/2002_09_15_englandssword_archive.html) for previous installments.)
 
 Iain claimed that "In a just society … the incarceration rate reflects the level of criminality in communities. Spending on corrections is therefore reactive." He also said he thought "the American experiment is one of the closest to 'justness' that there has ever been." I suggested that there were three difficulties with this: (1) We need to decide what's illegal: the things you can be locked up for have a tendency to vary over time and across societies. (2) There's room for argument over whether U.S. society is "one of the closest to 'justness' that there has ever been". (3) I question whether it is a "plain fact" that the prison boom was "driven by an increase in violent crime." Iain responds to the first two points:
 
