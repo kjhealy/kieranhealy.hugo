@@ -5,6 +5,7 @@ status: Published
 type: published
 citation: "&ldquo;Stable microbial states in an unstable Arctic landscape.&rdquo;  <em>Nature</em>."
 tag: stable-states
+file: stable-states.pdf
 subjects: climate change microbiome
 comments: no
 doi: 10.1038/s41586-026-11359-w
