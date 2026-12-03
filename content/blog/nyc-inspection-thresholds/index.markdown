@@ -11,7 +11,7 @@ Restaurants in New York City get inspected by the Department of Health and Menta
 On an initial inspection, a score below 14 gets an A grade right away. A score 14 or more means you'll get a second, unannounced inspection within a few weeks. At the reinspection, a score of below 14 gets an A, 14 to 27 gets a B, and 28 or more points gets you a C, which is the worst grade.
 
 The city publishes inspection data on [NYC
-OpenData](https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j). I put a version of them into an R package, [`nycrestaurants`](https://kjhealy.github.io/nycrestaurants/). It covers about
+OpenData](https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j). I put a version of it into an R package, [`nycrestaurants`](https://kjhealy.github.io/nycrestaurants/). It covers about
 27,500 restaurants with an active permit in November 2026 and has about 93,000
 inspections and 288,000 violations. Most of the inspections are from 2023 to
 2026. The inspections table looks like this:
