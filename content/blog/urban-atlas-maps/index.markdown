@@ -10,7 +10,7 @@ image: 00-01-nyc-passonneau-wurman-popdens-full.jpg
 
 {{% figure src="00-01-nyc-passonneau-wurman-popdens-full.jpg" alt="A two-page map of New York from the 1966 Urban Atlas. A grid of crimson circles covers Manhattan, the Bronx, northern Brooklyn, Queens, and part of New Jersey on the left page, and eastern Queens and Nassau County on the right page. The circles are solid in Manhattan and the Bronx and become open rings in the suburbs. A faint tan topographic map lies under the circles." caption="Residential population density in New York, from Passonneau and Wurman (1966)." class="full-width" %}}
 
-The style is very striking. It has a pleasingly high-modernist feel. The underlying maps are conventional with the symbols stamped on top. The titles are in wide sans-serif capitals. The legend is just a strip of symbols along the top edge of the sheet or, if the map has two variables, across the top and down one side. 
+The style is very striking, with a pleasingly high-modernist feel. There's an underlying conventional topographic map, and the symbols for the data are semi-transparently stamped on top. The titles are in wide sans-serif capitals. The legend is just a strip of symbols along the top edge of the sheet or, if the map has two variables, across the top and down one side. 
 
 {{% figure src="00-02-passonneau-wurman-title-page.png" alt="The title page of the Urban Atlas. The title is set in wide, heavy sans-serif capitals with the names of the two authors beside it. Below are a list of the foundations and institutions that supported the work and a credit to fifty-five students of the School of Architecture at Washington University, Saint Louis." caption="The title page." class="full-width" %}}
 
