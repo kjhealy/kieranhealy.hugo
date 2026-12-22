@@ -14,7 +14,7 @@ explicitly. Based on reactions I have gotten from people in other disciplines to
 speed about where a file went, or what a file is, or why that thing you tried
 "didn't work" just now. 
 
-It's not that students need to become system administrators or programmers. But some basic sense of the stuff app-centric, touch-based computing hides from you (with good reason!) is *extremely* useful for managing research projects that consist of a lot of files you need to keep track of. Now, of course, we're in the middle of an ongoing wave of transformation thanks to AI and its many applications. That stuff works via text and files as well. In fact, the entire thing runs on what are in effect inter-office memos. So, starting last year and all the moreso this past Fall, I started to cover it as well. I also started writing a draft of a book that contained the material. Here it is.
+It's not that students need to become system administrators or programmers. But some basic sense of the stuff that a single-app, touch-based model of computing hides from you (with good reason!) is *extremely* useful for managing research projects that consist of a lot of files you need to keep track of. Now, of course, we're in the middle of an ongoing wave of transformation thanks to AI and its many applications. That stuff works via text and files as well. In fact, the entire thing runs on what are in effect inter-office memos. So, starting last year and all the moreso this past Fall, I started to cover it as well. I also started writing a draft of a book that contained the material. Here it is.
 
 {{% figure src="plaintext-cover-us-plex-letter-tiny.png" alt="Cover for the book" caption="" link="https://plain-text.co" %}}
 
