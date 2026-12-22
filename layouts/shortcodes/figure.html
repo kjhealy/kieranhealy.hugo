@@ -14,7 +14,11 @@
 
 <figure{{ with .Get "class" }} class="{{ . }}"{{ end }}>
     {{- if $src -}}
+        {{- with .Get "link" -}}
+        <a href="{{ . }}"{{ with $.Get "target" }} target="{{ . }}"{{ end }}{{ with $.Get "rel" }} rel="{{ . }}"{{ end }}>
+        {{- else -}}
         <a href="{{ $src }}"{{ with .Get "target" }} target="{{ . }}"{{ end }}{{ with .Get "rel" }} rel="{{ . }}"{{ end }} data-fancybox>
+        {{- end -}}
     {{- end }}
     <img src="{{ $src }}"
          {{- if or (.Get "alt") (.Get "caption") }}
