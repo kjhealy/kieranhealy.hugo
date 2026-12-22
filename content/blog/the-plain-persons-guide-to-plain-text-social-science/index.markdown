@@ -29,20 +29,17 @@ the number of rows in a table" or "taking an average by group" can stand in for
 the application of much more complicated operations. This is a nice feature of
 the approach we'll take.
 
-There isn't a lot of social science, either. We won't be testing any
-social-scientific theories, or discussing the logic of research design or
+There isn't a lot of social science, either. We don't test any
+social-scientific theories, or discuss the logic of research design or
 methods of causal estimation. There is a certain amount of social theory,
 though. We need a little theory---particularly from the sociology of technology,
 organizations, and institutions---to understand why the tools we use to produce
 research papers and scholarly monographs look the way they do, why they are
 changing so quickly, and what their effects might be.
 
-There *is* quite a lot of plain-text. We will discuss files, the file system,
+There *is* quite a lot of plain-text. We discuss files, the file system,
 instructions typed at a Terminal's command line and other consoles, text editors
-used to write code in plain-text, and the production of tables, figures, and
-even whole papers and books like this one. We'll learn about how these projects
-are created and managed with tools that we interact with by typing text into
-boxes of some kind.
+used to write code in plain-text, and the production of tables, figures, papers and whole  books. We examine how these projects are created and managed with tools that we interact with by typing text into boxes of some kind.
 
 Because I'm a sociologist and not a software developer, a theme the book develops throughout is the connection between the rise of modern, bureaucratic organizations in the 19th and 20th centuries and the tools we currently use for data analysis. Efforts to manage, understand, and above all *control* complex, differentiated organizational systems created the demand for tools and techniques whose designs we still work with today. The book shows how the idea of "management" itself is right at the center of the history of these tools. Thinking critically about it helps us address practical questions of project organization. This isn't just a matter of historical interest, either. These concepts apply directly to how software agents now manage our projects, often to an astonishing degree of proficiency, and how they can be managed by us.
 
