@@ -10,7 +10,7 @@
 <p>Graduate and undergraduate courses I teach. Some of these are regularly offered, but the further you scroll down the page the further into the past you will travel.</p>
     
 {{ range .Pages.ByDate.Reverse }}
-    <h3>{{ .Params.title | safeHTML }} &nbsp;
+    <h3>{{ .Title | safeHTML }} &nbsp;
      {{ if isset .Params "syllabus" }}<span class = "smaller"> &rarr; <a class="scp" href="{{ .Params.syllabus }}">syllabus</a></span> {{ end }}
      {{ if isset .Params "website" }}<span class = "smaller"> &rarr; <a  class="scp" href="{{ .Params.website }}">website</a></span> {{ end }}</h3>
      <p>{{ .Content }}</p>

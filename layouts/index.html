@@ -24,7 +24,7 @@
   {{ else }}
 
     <li>
-      <a href="{{ .Permalink }}"> {{ .Params.title | safeHTML }} </a>
+      <a href="{{ .Permalink }}"> {{ .Title | safeHTML }} </a>
     </li>
   {{ end }}
   {{ end }}

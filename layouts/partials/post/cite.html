@@ -2,7 +2,7 @@
 {{- $names := split (.Site.Params.author.name | default "Kieran Healy") " " -}}
 {{- $last := index (last 1 $names) 0 -}}
 {{- $first := delimit (first (sub (len $names) 1) $names) " " -}}
-{{- $slug := .Params.slug | default .File.ContentBaseName -}}
+{{- $slug := .Slug | default .File.ContentBaseName -}}
 {{- $word := index (split (replaceRE `^(a|an|the)-` "" (lower $slug)) "-") 0 | replaceRE `%[0-9a-f]{2}|[^a-z0-9]` "" -}}
 {{- $key := printf "%s%s%s" (lower $last) (.Date.Format "2006") $word -}}
 {{- $title := .Title | plainify | htmlUnescape | replaceRE `([&%$#_])` `\$1` -}}
