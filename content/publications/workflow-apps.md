@@ -1,13 +1,9 @@
 ---
 title: "Choosing Your Workflow Applications"
-
 author: Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;Choosing Your Workflow Applications.&rdquo; <em>The Political Methodologist</em>, 18 (2), 9–18."
-tag: workflow 
+citation: '"Choosing Your Workflow Applications." *The Political Methodologist*, 18 (2), 9–18.'
 subjects: workflow latex text R
-comments: no
 file: workflow-apps.pdf
 date: 2011-04-20
 publishdate: 2011-04-20

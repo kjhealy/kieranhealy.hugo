@@ -1,13 +1,9 @@
 ---
 title: "Custom, Contract, and Kidney Exchange"
-
 author: Kieran Healy and Kimberly D. Krawiec
-status: Published
 type: published
-citation: "&ldquo;Custom, Contract, and Kidney Exchange.&rdquo; <em>Duke Law Journal</em>, 62:645–670."
-tag: custom-contract
+citation: '"Custom, Contract, and Kidney Exchange." *Duke Law Journal*, 62:645–670.'
 subjects: organs kidneys markets gift exchange
-comments: no
 file: custom-contract-kidney.pdf
 date: 2012-05-20
 publishdate: 2012-05-20

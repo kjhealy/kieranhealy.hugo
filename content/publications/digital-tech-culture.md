@@ -1,13 +1,10 @@
 ---
 title: "Digital Technology and Cultural Goods"
 author: Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;Digital Technology and Cultural Goods.&rdquo; <em>Journal of Political Philosophy</em>"
-tag: commodification
+citation: '"Digital Technology and Cultural Goods." *Journal of Political Philosophy*, 10:478–500.'
 subjects: commodification internet culture copyright
 file: jpp.pdf
-comments: no
 date: 2002-11-20
 publishdate: 2002-11-20
 ---

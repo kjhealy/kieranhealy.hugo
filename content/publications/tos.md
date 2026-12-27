@@ -2,15 +2,11 @@
 title: "The Ordinal Society"
 fave: true
 author: Marion Fourcade and Kieran Healy
-status: Published
 type: published
 whatkind: book
-overview: true
-buy: "<a href=\"https://www.amazon.com/Ordinal-Society-Marion-Fourcade/dp/0674971140\" style = \"background-color: #F99F46; border-radius: 5px; \">&nbsp;Buy on Amazon&nbsp;</a>"
-citation: "<em>The Ordinal Society</em>. Harvard University Press."
-tag: theory
+buy: https://www.amazon.com/Ordinal-Society-Marion-Fourcade/dp/0674971140
+citation: '*The Ordinal Society*. Harvard University Press.'
 subjects: technology society theory stratification economy culture markets
-comments: no
 date: 2024-04-05
 publishdate: 2024-04-05
 ---
@@ -20,7 +16,7 @@ publishdate: 2024-04-05
 
 <em>The Ordinal Society</em> is an argument about how digital capitalism is reformatting the world. [Read the table of contents and the first twenty pages (PDF)](https://theordinalsociety.com/images/tos_sample.pdf).
 
-<p><figure><img src="http://kieranhealy.org/files/misc/tos_cover_1024.png" alt="The Ordinal Society"></figure></p>
+<p><figure><img src="/files/misc/tos_cover_1024.png" alt="The Ordinal Society"></figure></p>
 
 <br />
 

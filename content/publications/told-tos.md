@@ -1,21 +1,14 @@
 ---
 title: "Tales of light and darkness: a response to comments on The
 Ordinal Society"
-fave: false
 author: Marion Fourcade and Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;Tales of light and darkness: a response to comments on <em>The Ordinal Society</em>.&rdquo; <em>Journal of Cultural Economy</em> 19 (1): 167-169." 
-tag: told-tos-response
+citation: '"Tales of light and darkness: a response to comments on *The Ordinal Society*." *Journal of Cultural Economy* 19 (1): 167-169.'
 file: told-tos-response.pdf
 subjects: ordinal society inequality stratification
-comments: no
 doi: 10.1080/17539350.2025.2523767
 date: 2025-07-17
 publishdate: 2025-07-17
-filter:
-  - erb
-  - markdown
 ---
 
 We respond to four reviews of _The Ordinal Society_. We argue that

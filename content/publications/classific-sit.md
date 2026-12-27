@@ -1,13 +1,9 @@
 ---
 title: "Classification Situations"
-
 author: Marion Fourcade and Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;Classification Situations: Life-Chances in the Neoliberal Era.&rdquo; <em>Accounting, Organizations, and Society</em>, 38:559–572."
-tag: classification-situations
+citation: '"Classification Situations: Life-Chances in the Neoliberal Era." *Accounting, Organizations, and Society*, 38:559–572.'
 subjects: credit algorithms scores stratification classification
-comments: no
 file: classification-situations.pdf
 date: 2013-12-15
 publishdate: 2013-12-15

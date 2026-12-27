@@ -1,13 +1,9 @@
 ---
 title: "Sociology"
-
 author: Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;Sociology.</em>&rdquo; In <em>A Companion to Contemporary Political Philosophy</em> (Second Edition), pp90-122, edited by Robert E. Goodin, Philip Pettit, and Thomas Pogge. Blackwell, New York."
-tag: sociology-pol-phil
+citation: '"Sociology." In *A Companion to Contemporary Political Philosophy* (Second Edition), pp90-122, edited by Robert E. Goodin, Philip Pettit, and Thomas Pogge. Blackwell, New York.'
 subjects: sociology political philosophy
-comments: no
 file: sociology-ctcpp-proofs.pdf
 date: 2008-05-20
 publishdate: 2008-05-20

@@ -1,13 +1,9 @@
 ---
 title: "Embedded altruism: Blood collection regimes and the European Union’s donor population"
-
 author: Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;Embedded altruism: Blood collection regimes and the European Union’s donor population.&rdquo; <em>American Journal of Sociology</em>, 105:1633–57."
-tag: blood-europe
+citation: '"Embedded altruism: Blood collection regimes and the European Union’s donor population." *American Journal of Sociology*, 105:1633–57.'
 subjects: europe blood titmuss
-comments: no
 file: embed-alt.pdf
 date: 2000-07-20
 publishdate: 2000-07-20

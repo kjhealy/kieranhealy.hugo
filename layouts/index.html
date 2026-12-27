@@ -15,10 +15,9 @@
 
   {{ if .Params.citation }}
   <li>
-    {{ .Params.citation | safeHTML }}     
+    {{ .RenderString .Params.citation }}     
     {{ if isset .Params "file" }} »  <a class="scp" href="{{.Site.BaseURL}}files/papers/{{ .Params.file }}">pdf</a>{{ end }}
-    {{ if isset .Params "overview" }} » <a class="scp" href="{{ .Permalink }}">overview</a> {{ end }}
-<!--    {{ if isset .Params "buy" }} {{ .Params.buy | safeHTML }} {{ end }} -->
+    {{ if eq .Params.whatkind "book" }} » <a class="scp" href="{{ .Permalink }}">overview</a> {{ end }}
   </li>
 
   {{ else }}

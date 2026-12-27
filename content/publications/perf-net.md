@@ -2,12 +2,9 @@
 title: "The Performativity of Networks"
 fave: true
 author: Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;The Performativity of Networks.&rdquo; <em>European Journal of Sociology</em>, 56:175–205."
-tag: performativity-networks 
+citation: '"The Performativity of Networks." *European Journal of Sociology*, 56:175–205.'
 subjects: performativity networks theory algorithms social
-comments: no
 file: performativity.pdf
 date: 2015-06-15
 publishdate: 2015-06-15

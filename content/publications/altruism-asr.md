@@ -1,13 +1,9 @@
 ---
 title: "Altruism as an Organizational Problem"
-
 author: Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;Altruism as an Organizational Problem: the case of Organ Procurement.</em>&rdquo; <em>American Sociological Review</em> 69:387–404."
-tag: organs-altruism
+citation: '"Altruism as an Organizational Problem: the case of Organ Procurement." *American Sociological Review* 69:387–404.'
 subjects: organs altruism
-comments: no
 file: asr2004.pdf
 date: 2004-05-20
 publishdate: 2004-05-20

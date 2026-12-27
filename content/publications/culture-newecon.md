@@ -1,13 +1,9 @@
 ---
 title: "What’s new for Culture in the New Economy?"
-
 author: Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;What’s new for Culture in the New Economy?&rdquo; <em>Journal of Arts Management, Law, and Society</em>, 32:86–103."
-tag: internet
+citation: '"What’s new for Culture in the New Economy?" *Journal of Arts Management, Law, and Society*, 32:86–103.'
 subjects: internet goods culture
-comments: no
 file: culture-newecon.pdf
 date: 2002-07-20
 publishdate: 2002-07-20

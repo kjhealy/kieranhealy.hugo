@@ -1,12 +1,9 @@
 ---
 title: "The Plain Person's Guide to Plain Text Social Science"
 author: Kieran Healy
-status: Unpublished
 type: unpublished
-citation: "&ldquo;The Plain Person&#8217;s Guide to Plain Text Social Science.&rdquo;"
-tag: workflow 
+citation: '"The Plain Person’s Guide to Plain Text Social Science."'
 subjects: workflow latex text R knitr RMarkdown
-comments: no
 file: plain-person-text.pdf
 date: 2018-04-27
 publishdate: 2018-04-27

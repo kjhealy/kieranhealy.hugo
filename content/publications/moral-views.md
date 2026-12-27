@@ -1,12 +1,9 @@
 ---
 title: "Moral Views of Market Society"
 author: Marion Fourcade and Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;Moral Views of Market Society.</em>&rdquo; <em>Annual Review of Sociology</em> 33:285–311."
-tag: moral-views-market
+citation: '"Moral Views of Market Society." *Annual Review of Sociology* 33:285–311.'
 subjects: market moral order sociology economics
-comments: no
 file: moral-views-ARS.pdf
 date: 2007-05-20
 publishdate: 2007-05-20

@@ -1,21 +1,13 @@
 ---
 title: "Organ Entrepreneurs"
-
 author: Kieran Healy and Kimberly D. Krawiec
-status: Published
 type: published
-citation: "&ldquo;Organ Entrepreneurs.&rdquo; <em>The Cambridge Handbook of Law and Entrepreneurship in the United States</em>, D. Gordon Smith, Brian Broughton, and Christine Hurt, eds, Cambridge University Press 2022, pp.268-282." 
-tag: orgentrep
+citation: '"Organ Entrepreneurs." *The Cambridge Handbook of Law and Entrepreneurship in the United States*, D. Gordon Smith, Brian Broughton, and Christine Hurt, eds, Cambridge University Press 2022, pp.268-282.'
 file: orgentrep.pdf
 subjects: organs law markets sociology gifts obfuscated exchange
-comments: no
 doi: 10.1017/9781316771105.019
 date: 2022-10-24
 publishdate: 2022-10-24
-filter:
-  - erb
-  - markdown
-  - rubypants
 ---
 
 Entrepreneurs have been very much present throughout the history of

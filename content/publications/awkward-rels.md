@@ -1,20 +1,12 @@
 ---
 title: "Dealing with Awkward Relations"
-
 author: Kieran Healy
-status: Inactive
 type: retired
-citation: "&ldquo;Dealing with Awkward Relations.&rdquo;"
-tag: awkward-relations
+citation: '"Dealing with Awkward Relations."'
 file: awkward-relations.pdf
 subjects: economic sociology zelizer relational work
-comments: no
 date: 2014-11-12
 publishdate: 2014-11-12
-filter:
-  - erb
-  - markdown
-  - rubypants
 ---
 Are we seeing a move in economic sociology from the idea of
 "embeddedness" to that of "relational work"? If so, is this a good

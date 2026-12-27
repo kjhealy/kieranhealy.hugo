@@ -1,13 +1,9 @@
 ---
 title: "The emergence of HIV in the U.S. blood supply: organizations, obligations and the management of uncertainty"
-
 author: Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;The emergence of HIV in the U.S. blood supply: organizations, obligations and the management of uncertainty.&rdquo; <em>Theory and Society</em>, 28:529–558."
-tag: blood-hiv
+citation: '"The emergence of HIV in the U.S. blood supply: organizations, obligations and the management of uncertainty." *Theory and Society*, 28:529–558.'
 subjects: hiv blood titmuss
-comments: no
 file: ts.pdf
 date: 1999-07-20
 publishdate: 1999-07-20

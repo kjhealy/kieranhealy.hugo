@@ -1,13 +1,9 @@
 ---
 title: "Do Presumed Consent Laws Raise Organ Procurement Rates?"
-
 author: Kieran Healy
-status: Published
 type: published
-citation: "&ldquo;Do Presumed Consent Laws Raise Organ Procurement Rates?</em>&rdquo; <em>DePaul Law Review</em> 55:1017–1043."
-tag: presumed-informed-consent
+citation: '"Do Presumed Consent Laws Raise Organ Procurement Rates?" *DePaul Law Review* 55:1017–1043.'
 subjects: presumed consent organs
-comments: no
 file: presumed-consent.pdf
 date: 2006-05-20
 publishdate: 2006-05-20

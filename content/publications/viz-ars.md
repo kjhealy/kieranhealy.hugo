@@ -1,13 +1,9 @@
 ---
 title: "Data Visualization in Sociology"
-
 author: Kieran Healy and James Moody
-status: Published
 type: published
-citation: "&ldquo;Data Visualization in Sociology.&rdquo; <em>Annual Review of Sociology</em>, 40:105–128."
-tag: dataviz-ars
+citation: '"Data Visualization in Sociology." *Annual Review of Sociology*, 40:105–128.'
 subjects: data visualization methods review
-comments: no
 file: data-visualization.pdf
 date: 2014-06-15
 publishdate: 2014-06-15
