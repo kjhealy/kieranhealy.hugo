@@ -1,5 +1,5 @@
 ---
-title: "The Plain Person's Guide to Plain Text Social Science"
+title: "The Plain Person's Guide to Plain-Text Social Science"
 date: 2026-12-22T10:19:32-05:00
 categories: [R,Sociology,IT,Data,Nerdery]
 mathjax: false
@@ -18,7 +18,7 @@ It's not that students need to become system administrators or programmers. But 
 
 {{% figure src="plaintext-cover-us-plex-letter-tiny.png" alt="Cover for the book" caption="" link="https://plain-text.co" %}}
 
-[*The Plain Person's Guide to Plain Text Social Science*](https://plain-text.co) is a practical guide to doing quantitative social science with
+[*The Plain Person's Guide to Plain-Text Social Science*](https://plain-text.co) is a practical guide to doing quantitative social science with
 plain-text tools. By "quantitative" I don't mean that it's a book about
 statistics. There is a little bit of statistical work here and there, but not
 that much, and apart from some quick descriptions for the purposes of clarity I

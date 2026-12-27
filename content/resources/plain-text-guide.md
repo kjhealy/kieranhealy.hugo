@@ -1,5 +1,5 @@
 ---
-title: "The Plain Person's Guide to Plain Text Social Science"
+title: "The Plain Person's Guide to Plain-Text Social Science"
 link: http://plain-text.co
 image: /files/misc/plaintext-cover-us-plex-letter-tiny.png
 image_width: 250
