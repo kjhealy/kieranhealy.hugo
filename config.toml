@@ -10,7 +10,7 @@ publishdir = "public"
 locale = "en-US"
 defaultContentLanguage = "en"                             # en / zh-cn / ... (This field enableRobotsTXT = true
 enableEmoji = false
-theme = ["hugo-video", "even"]
+theme = "even"
 
 # Syntax highlighting by Chroma. NOTE: Don't enable `highlightInClient` and `chroma` at the same time!
 pygmentsOptions = "linenos=table"
@@ -124,8 +124,6 @@ blog = "/blog/archives/:year/:month/:day/:slug"
   postMetaInFooter = false   # contain author, lastMod, markdown link, license           #
   linkToMarkDown = false    # Only effective when hugo will output .md files.           #
   contentCopyright = ''     # e.g. '<a rel="license noopener" href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">CC BY-NC-ND 4.0</a>'
-
-  baiduPush = false        # baidu push                  # 百度
 
   # Link custom CSS and JS assets
   #   (relative to /static/css and /static/js respectively)
