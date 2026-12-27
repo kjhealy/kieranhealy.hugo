@@ -7,6 +7,6 @@ static/css/stylesheet-min.css
 static/css/stylesheet.css
 static/css/syntax-min.css
 static/
-resources/
+/resources/
 /layouts/other/
 /layouts/section/covid.html

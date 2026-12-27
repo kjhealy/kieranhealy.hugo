@@ -1,0 +1,28 @@
+/* Resources page */
+
+.resources h2 {
+  margin-top: 2.2em;
+}
+
+.resource {
+  display: flow-root;
+  margin: 1em 0;
+}
+
+.resource > p:first-of-type {
+  margin-top: 0;
+}
+
+.resource > p:last-of-type {
+  margin-bottom: 0;
+}
+
+.resource img {
+  float: left;
+  padding: 5px 10px 5px 3px;
+}
+
+.resource-thumbnail img {
+  width: 140px;
+  padding: 0;
+}

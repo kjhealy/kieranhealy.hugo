@@ -1,0 +1,16 @@
+{{- /*
+One entry on the Resources page.
+
+page       The item's page. Uses title, link, image, and image_width.
+thumbnail  If true, show the linked image and text without a heading.
+*/}}
+{{- $page := .page }}
+{{- if not .thumbnail }}
+  <h3><a href="{{ $page.Params.link }}">{{ $page.Title }}</a> &rarr;</h3>
+{{- end }}
+<div class="resource{{ if .thumbnail }} resource-thumbnail{{ end }}">
+  {{- with $page.Params.image }}
+    <a href="{{ $page.Params.link }}"><img src="{{ . | relURL }}" alt="{{ $page.Title }}"{{ with $page.Params.image_width }} width="{{ . }}"{{ end }}></a>
+  {{- end }}
+  {{ $page.Content }}
+</div>
