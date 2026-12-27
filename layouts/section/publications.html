@@ -14,102 +14,15 @@
     &rarr; <a href = "https://scholar.google.com/citations?user=YWEuPuIAAAAJ&hl=en"><em>Google Scholar Profile</em></a>
 
 <div class="posts">
+{{- $pages := .RegularPages }}
+{{- $books := where $pages "Params.whatkind" "book" }}
+{{- $other := where $pages "Params.whatkind" "!=" "book" }}
 
-<h3>Books</h3>
-<ul class = "publication">
-{{ range (where .Data.Pages "Params.whatkind" "book").GroupByPublishDate "2006" "desc" }}
-
-<!-- <h3>{{ .Key }}</h3> -->
-
-{{ range .Pages.ByPublishDate.Reverse }}
-<li>{{ .Params.citation | safeHTML }}
-  <a class="scp" href="{{ .Permalink }}"> &middot; overview</a>
-  {{ if isset .Params "file" }}
-  <a class="scp" href="{{.Site.BaseURL}}files/papers/{{ .Params.file }}"> &middot; pdf</a>
-  {{ end }}
-
-  <!-- >{{ if isset .Params "buy" }} &middot; {{ .Params.buy | safeHTML }} {{ end }} -->
-
-</li>
-{{ end }}
-
-{{- end}}
-</ul>
-
-
-<h3>Working Papers</h3>
-<ul class = "publication">
-{{ range (where .Data.Pages "Type" "unpublished").GroupByDate "2006" "desc" }}
-
-<!-- <h3>{{ .Key }}</h3> -->
-
-{{ range .Pages.ByDate.Reverse }}
-<li>{{ .Params.citation | safeHTML }} 
-  <a class="scp" href="{{ .Permalink }}"> &middot; abstract</a> 
-  {{ if isset .Params "file" }}
-  <a class="scp" href="{{.Site.BaseURL}}files/papers/{{ .Params.file }}"> &middot; pdf</a>
-  {{ end }}
-</li>
-{{ end }}
-
-{{- end}}
-</ul>
-
-<h3>Retired Papers</h3>
-<ul class = "publication">
-{{ range (where .Data.Pages "Type" "retired").GroupByDate "2006" "desc" }}
-
-<!-- <h3>{{ .Key }}</h3> -->
-
-{{ range .Pages.ByDate.Reverse }}
-<li>{{ .Params.citation | safeHTML }} 
-  <a class="scp" href="{{ .Permalink }}"> &middot; abstract</a> 
-  {{ if isset .Params "file" }}
-  <a class="scp" href="{{.Site.BaseURL}}files/papers/{{ .Params.file }}"> &middot; pdf</a>
-  {{ end }}
-</li>
-{{ end }}
-
-{{- end}}
-</ul>
-
-
-<h3>Articles and Book Chapters</h3>
-<ul class = "publication">
-{{ range (where (where .Data.Pages "Type" "published") ".Params.whatkind" "!=" "book").GroupByPublishDate "2006" "desc" }}
-
-<!-- <h3>{{ .Key }}</h3> -->
-{{ range .Pages.ByPublishDate.Reverse }}
-{{ if ne .Params.whatkind "book" }}
-<li>{{ .Params.citation | safeHTML }} 
-  <a class="scp" href="{{ .Permalink }}"> &middot; abstract</a> 
-  {{ if isset .Params "file" }}
-  <a class="scp" href="{{.Site.BaseURL}}files/papers/{{ .Params.file }}"> &middot; pdf</a>
-  {{ end }}
-</li>
-{{ end }}
-{{ end }}
-{{- end}}
-</ul>
-
-<h3>Essays and Reviews</h3>
-<ul class = "publication">
-{{ range (where (where .Data.Pages "Type" "other") ".Params.whatkind" "!=" "book").GroupByPublishDate "2006" "desc" }}
-
-<!-- <h3>{{ .Key }}</h3> -->
-{{ range .Pages.ByPublishDate.Reverse }}
-{{ if ne .Params.whatkind "book" }}
-<li>{{ .Params.citation | safeHTML }} 
-  <a class="scp" href="{{ .Permalink }}"> &middot; abstract</a> 
-  {{ if isset .Params "file" }}
-  <a class="scp" href="{{.Site.BaseURL}}files/papers/{{ .Params.file }}"> &middot; pdf</a>
-  {{ end }}
-</li>
-{{ end }}
-{{ end }}
-{{ end }}
-</ul>
-  </div>
-  </div>
+{{ partial "publications/list.html" (dict "heading" "Books" "label" "overview" "pages" $books.ByPublishDate.Reverse) }}
+{{ partial "publications/list.html" (dict "heading" "Working Papers" "label" "abstract" "pages" (where $pages "Type" "unpublished").ByDate.Reverse) }}
+{{ partial "publications/list.html" (dict "heading" "Retired Papers" "label" "abstract" "pages" (where $pages "Type" "retired").ByDate.Reverse) }}
+{{ partial "publications/list.html" (dict "heading" "Articles and Book Chapters" "label" "abstract" "pages" (where $other "Type" "published").ByPublishDate.Reverse) }}
+{{ partial "publications/list.html" (dict "heading" "Essays and Reviews" "label" "abstract" "pages" (where $other "Type" "other").ByPublishDate.Reverse) }}
+</div>
+</div>
 {{- end }}
-

@@ -1,0 +1,10 @@
+/* "Cite this post" popover. Markup is in layouts/partials/post/cite.html */
+.post-meta{position:relative}
+.post-cite::before{content:'·'}
+.cite-toggle,.cite-copy{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+.cite-toggle{color:#a0645c}
+.cite-toggle:hover,.cite-toggle[aria-expanded=true]{color:#0047AB}
+.cite-panel{position:absolute;z-index:10;left:0;top:100%;margin-top:6px;width:min(36rem,100%);box-sizing:border-box;padding:10px 12px;background:#fff;border:1px solid #e6e6e6;border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.08);text-align:left}
+.cite-bib{margin:0 0 8px;padding:0;background:none;font-size:12px;line-height:1.5;color:#34495e;white-space:pre-wrap;overflow-wrap:anywhere}
+.cite-copy{font-size:13px;padding:2px 8px;border:1px solid #e6e6e6;border-radius:3px}
+.cite-copy:hover{color:#0047AB;border-color:#0047AB}

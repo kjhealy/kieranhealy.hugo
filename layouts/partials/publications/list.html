@@ -1,0 +1,19 @@
+{{- /*
+A headed list of publications.
+
+heading  Section heading.
+pages    The pages to list, in order.
+label    Text of the link to each item's own page.
+*/}}
+{{- $label := .label }}
+<h3>{{ .heading }}</h3>
+<ul class="publication">
+{{- range .pages }}
+  <li>{{ .Params.citation | safeHTML }}
+    <a class="scp" href="{{ .Permalink }}"> &middot; {{ $label }}</a>
+    {{- with .Params.file }}
+    <a class="scp" href="{{ printf "files/papers/%s" . | absURL }}"> &middot; pdf</a>
+    {{- end }}
+  </li>
+{{- end }}
+</ul>
