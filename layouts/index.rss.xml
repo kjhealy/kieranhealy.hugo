@@ -1,4 +1,4 @@
-{{- $pages := .Site.Pages -}}
+{{- $pages := (where .Site.RegularPages "Section" "blog").ByDate.Reverse -}}
 {{- $limit := .Site.Config.Services.RSS.Limit -}}
 {{- if ge $limit 1 -}}
 {{- $pages = $pages | first $limit -}}
@@ -20,7 +20,6 @@
     {{ end }}
 
     {{ range $pages }}
-    {{ if or (eq .Section "blog") (eq .Section "categories") }}
     <item>
       <title>{{ .Title }}</title>
       <link>{{ .Permalink }}</link>
@@ -29,7 +28,6 @@
       <guid>{{ .Permalink }}</guid>
       <description>{{ .Content | html }}</description>
     </item>
-    {{ end }}
     {{ end }}
   </channel>
 </rss>

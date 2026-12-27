@@ -1,8 +1,6 @@
-{{- define "title" }}{{ T "archive" }} - {{ .Site.Title }}{{ end -}}
+{{- define "title" }}{{ .Title }} - {{ .Site.Title }}{{ end -}}
 
 {{- define "content" }}
-
-{{ $baseurl := .Site.BaseURL }}
 
 <div class="posts">
       <h1 class="post-title">{{ .Title }}</h1>

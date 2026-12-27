@@ -1,10 +1,8 @@
-{{- define "title" }}{{ T "archive" }} - {{ .Site.Title }}{{ end -}}
+{{- define "title" }}{{ .Title }} - {{ .Site.Title }}{{ end -}}
 
 {{- define "content" }}
 
-{{ $baseurl := .Site.BaseURL }}
-
-<div id="content" class="posts">
+<div class="posts">
 
     <!-- post-header -->
     <header class="post-header">
@@ -33,9 +31,9 @@ you need it.</p>
 
 <center>
 <div class="logo-wrapper">
-<a href="https://mastodon.social/@kjhealy" class="logo" title="Mastodon"><img class="icon-svg" src = "/icons/mastodon.svg"></a>
-<a href="https://github.com/kjhealy" class="logo" title="GitHub"><img class="icon-svg" src = "/icons/github.svg"></a>
-<a href="https://scholar.google.com/citations?user=YWEuPuIAAAAJ&hl=en" class="logo" title="Google Scholar"><img class="icon-svg" src = "/icons/googlescholar.svg"></a>
+<a href="https://mastodon.social/@kjhealy" class="logo" title="Mastodon"><img class="icon-svg" src="/icons/mastodon.svg" alt="Mastodon"></a>
+<a href="https://github.com/kjhealy" class="logo" title="GitHub"><img class="icon-svg" src="/icons/github.svg" alt="GitHub"></a>
+<a href="https://scholar.google.com/citations?user=YWEuPuIAAAAJ&hl=en" class="logo" title="Google Scholar"><img class="icon-svg" src="/icons/googlescholar.svg" alt="Google Scholar"></a>
 <a href="https://kieranhealy.org/index.xml" type="application/rss+xml" class="iconfont icon-rss" title="rss"></a>
 </div>
 </center>
