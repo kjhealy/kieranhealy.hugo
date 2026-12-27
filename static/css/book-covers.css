@@ -1,0 +1,18 @@
+/* Row of book covers. Markup is in layouts/partials/book-covers.html */
+
+.book-covers {
+  display: flex;
+  gap: 16px;
+  margin: 1.5em 0;
+}
+
+.book-covers a {
+  flex-basis: 0;
+  min-width: 0;
+}
+
+.book-covers img {
+  display: block;
+  width: 100%;
+  height: auto;
+}

@@ -1,0 +1,16 @@
+{{- /*
+A row of book covers, each linking to the book's page.
+
+Takes a slice of file names in content/publications, in display order. Each
+book's cover is set by `cover` in its front matter, relative to static/.
+Each cover grows in proportion to its aspect ratio, so all have equal height.
+*/}}
+<div class="book-covers">
+{{- range . }}
+  {{- $book := site.GetPage (printf "/publications/%s" .) }}
+  {{- $cover := (resources.Get $book.Params.cover).Resize "x480 jpg q88" }}
+  <a href="{{ $book.RelPermalink }}" title="{{ $book.Title }}" style="flex-grow: {{ div (float $cover.Width) $cover.Height }}">
+    <img src="{{ $cover.RelPermalink }}" width="{{ $cover.Width }}" height="{{ $cover.Height }}" alt="{{ $book.Title }}">
+  </a>
+{{- end }}
+</div>

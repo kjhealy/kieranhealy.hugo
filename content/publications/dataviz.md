@@ -4,6 +4,7 @@ fave: true
 author: Kieran Healy
 type: published
 whatkind: book
+cover: files/misc/dv2e-cover-pupress.jpg
 buy: https://www.amazon.com/Data-Visualization-Second-Practical-Introduction/dp/0691290989
 buy_label: Pre-Order on Amazon
 citation: '*Data Visualization*. Second Edition. Princeton University Press.'

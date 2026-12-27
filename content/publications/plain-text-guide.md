@@ -3,6 +3,7 @@ title: "The Plain Person’s Guide to Plain-Text Social Science"
 author: Kieran Healy
 type: published
 whatkind: book
+cover: files/misc/plaintext-cover-us-plex-letter.png
 aliases:
   - /publications/plain-person-text/
 buy: https://payhip.com/b/FhonW

@@ -3,6 +3,7 @@ title: "Last Best Gifts: Altruism and the Market for Human Blood and Organs"
 author: Kieran Healy
 type: published
 whatkind: book
+cover: files/misc/lbg-large.jpg
 fave: true
 buy: https://www.amazon.com/Last-Best-Gifts-Altruism-Market/dp/0226322378
 citation: '*Last Best Gifts*. University of Chicago Press.'

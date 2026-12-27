@@ -4,6 +4,7 @@ fave: true
 author: Marion Fourcade and Kieran Healy
 type: published
 whatkind: book
+cover: files/misc/tos_cover_1024.png
 buy: https://www.amazon.com/Ordinal-Society-Marion-Fourcade/dp/0674971140
 citation: '*The Ordinal Society*. Harvard University Press.'
 subjects: technology society theory stratification economy culture markets
