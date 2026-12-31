@@ -2,9 +2,13 @@
 (function() {
   'use strict';
 
-  // Only run on wider screens
+  // Must match the sidenote breakpoint in footnotes.css. Use matchMedia rather
+  // than window.innerWidth: innerWidth includes the scrollbar, but Safari's
+  // media queries don't, so the two can disagree near the breakpoint.
+  const wideScreen = window.matchMedia('(min-width: 1200px)');
+
   function shouldUseSidenotes() {
-    return window.innerWidth >= 1200;
+    return wideScreen.matches;
   }
 
   function initSidenotes() {
@@ -193,22 +197,14 @@
     initialize();
   }
 
-  // Handle window resize with debouncing
-  let resizeTimer;
-  window.addEventListener('resize', function() {
-    clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(function() {
-      if (shouldUseSidenotes()) {
-        if (!document.querySelector('.sidenote')) {
-          resetPopups();
-          initSidenotes();
-        }
-      } else {
-        if (document.querySelector('.sidenote')) {
-          resetSidenotes();
-          initPopups();
-        }
-      }
-    }, 250);
+  // Switch modes when the breakpoint is crossed
+  wideScreen.addEventListener('change', function() {
+    if (shouldUseSidenotes()) {
+      resetPopups();
+      initSidenotes();
+    } else {
+      resetSidenotes();
+      initPopups();
+    }
   });
 })();

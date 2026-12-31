@@ -69,7 +69,13 @@
   cursor: pointer;
 }
 
-/* Tufte-style sidenotes for wider screens */
+/* Never show sidenotes inline below the breakpoint */
+.sidenote {
+  display: none;
+}
+
+/* Tufte-style sidenotes for wider screens.
+   Keep this breakpoint in sync with sidenotes.js */
 @media (min-width: 1200px) {
   .post-content {
     position: relative;
@@ -82,6 +88,7 @@
 
   /* The actual sidenote in the margin */
   .sidenote {
+    display: block;
     float: right;
     clear: right;
     margin-right: -280px;
